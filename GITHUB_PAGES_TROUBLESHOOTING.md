@@ -178,8 +178,7 @@ git push origin gh-pages --force
 ## 备用方案
 
 如果 GitHub Pages 持续失败，立即切换到：
-1. **Vercel**：https://vercel.com/new（最快，5 分钟）
-2. **Cloudflare Pages**：https://pages.cloudflare.com（国内最佳）
+1. **Cloudflare Pages**：https://pages.cloudflare.com（国内最佳，推荐）
 
 ---
 创建时间：2026-03-21 22:47

@@ -72,19 +72,7 @@ git push github main
 
 ---
 
-### 方案 3️⃣：Vercel（已有部署）
-
-**现状**：
-- ✅ 已部署：https://lvmu-ecommerce-nine.vercel.app
-- ⚠️ 国内访问可能被墙（部分地区可访问）
-
-**建议**：
-- 可以作为备用方案
-- 如果用户能访问 Vercel，这是最方便的选择
-
----
-
-### 方案 4️⃣：阿里云 OSS + CDN（付费，稳定）
+### 方案 3️⃣：阿里云 OSS + CDN（付费，稳定）
 
 **优点**：
 - ✅ 国内访问速度最快
@@ -106,7 +94,7 @@ git push github main
 |------|----------|
 | 个人测试/演示 | Cloudflare Pages |
 | 国内用户访问 | Cloudflare Pages 或 阿里云 OSS |
-| 国际用户访问 | Vercel 或 GitHub Pages |
+| 国际用户访问 | GitHub Pages |
 | 正式商用 | 阿里云 OSS + CDN + 自定义域名 |
 
 ---
